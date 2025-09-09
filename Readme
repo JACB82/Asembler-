@@ -1,14 +1,13 @@
 # Laboratorio 1 - Simulación y optimización (MIPS)
 
 Archivos:
-- TuApellidoTuNombre_Mayor.asm : Determina el mayor entre 3-5 números.
-- TuApellidoTuNombre_Menor.asm : Determina el menor entre 3-5 números.
-- TuApellidoTuNombre_Fibonacci.asm : Genera n elementos de Fibonacci y su suma.
+- CuestaJose_Y_DEarcoKevin_mayor.asm : Determina el mayor entre 3-5 números.
+- CuestaJose_Y_DEarcoKevin_Menor.asm : Determina el menor entre 3-5 números.
+- CuestaJose_Y_DEarcoKevin_Fibonacci.asm : Genera n elementos de Fibonacci y su suma.
 
 Instrucciones:
 1. Abrir cada .asm en MARS (Mars4_5).
 2. Assemble -> Run.
 3. Proporcionar las entradas solicitadas en la consola de I/O.
 
-Autor: TuNombre TuApellido
-Repositorio: (aquí tu link)
+
